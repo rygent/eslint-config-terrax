@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+# [0.6.1](https://github.com/rygent/eslint-config-terrax/compare/0.6.0...0.6.1) - (2026-12-26)
+
+## Refactor
+
+- Remove fixup plugin on supported eslint v10 ([a85ec2b](https://github.com/rygent/eslint-config-terrax/commit/a85ec2b70e7656b91155be3fef0e1e57b7ed5fe0)) by @rygent
+
 # [0.6.0](https://github.com/rygent/eslint-config-terrax/compare/0.5.0...0.6.0) - (2026-04-19)
 
 ## Features
